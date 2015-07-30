@@ -1,5 +1,6 @@
 RAE todo:
  * Review website. Offer DFC specific feedback.
+    * Sent Thu 7/30 4:28pm
  * Provide photos/images for website.
  * Review & update documents used in previous camp, including registration form hosted via Google Forms.
  * Once flyer is nailed down, post flyers. (Public libraries, Alley's, Edg clam shack, Menemsha, Main St. Edg, ...)
