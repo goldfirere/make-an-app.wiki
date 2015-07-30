@@ -1,4 +1,4 @@
-- Camp meets 9-4 on Tue Aug 18 at FCCWT, including a break 12-1 for lunch. Water fight at the end.
+- Camp meets 10-5 on Tue Aug 18 at FCCWT, including a break 12:30-1:15 for lunch. Water fight at the end.
 
 - The goal for the morning would be Crash Course 2 (space invaders) from the website. More confident students are welcome to embellish. Somewhere in here will be some lecturing about concepts in Stencyl. Q: Better to teach before or after Crash Course 2? A: Split it up! Do some teaching before and some after.
 
