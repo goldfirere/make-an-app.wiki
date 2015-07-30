@@ -12,3 +12,5 @@ DFC todo:
  * Test installation procedure.
  * Test iOS deployment.
  * Publicize within networks, and to newspapers & MV schedule websites.
+* * emails / texts sent to reporters / editors for MV Gazette & MV Times
+* * I sent emails out to all waitlisted / interested people from Minecraft camp, as well as some friends network.  Will send out more. 
