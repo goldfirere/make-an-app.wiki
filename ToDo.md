@@ -1,0 +1,14 @@
+RAE todo:
+ * Review website. Offer DFC specific feedback.
+ * Provide photos/images for website.
+ * Review & update documents used in previous camp, including registration form hosted via Google Forms.
+ * Once flyer is nailed down, post flyers. (Public libraries, Alley's, Edg clam shack, Menemsha, Main St. Edg, ...)
+
+ * Write up installation instructions for students (will need details filled in by DFC about iOS & such)
+ * Write up instructions for the morning.
+ * Write up project samples for the afternoon.
+
+DFC todo:
+ * Test installation procedure.
+ * Test iOS deployment.
+ * Publicize within networks, and to newspapers & MV schedule websites.
