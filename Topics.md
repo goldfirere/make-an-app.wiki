@@ -5,3 +5,4 @@ Things that should be covered in a lecture format.
 * Variables (attributes)
 * "boolean"
 * Compiling
+* ogg vs mp3
